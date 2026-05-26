@@ -1,0 +1,7583 @@
+{
+  "generatedAt": "2026-05-25T16:19:01.858021+00:00",
+  "latestDate": "2026-05-22",
+  "totalDates": 505,
+  "missingLocalMarketDays": [],
+  "dates": [
+    {
+      "date": "2026-05-22",
+      "validRows": 3533007,
+      "totalVol": 73252493,
+      "totalPremium": 35237979831,
+      "marketCp": 1.5643905479046158,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-21",
+      "validRows": 3093681,
+      "totalVol": 64563068,
+      "totalPremium": 35653584286,
+      "marketCp": 1.5178350065779993,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-20",
+      "validRows": 2922043,
+      "totalVol": 56518934,
+      "totalPremium": 32531840188,
+      "marketCp": 1.5937596874873654,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-19",
+      "validRows": 2965652,
+      "totalVol": 60472311,
+      "totalPremium": 35582267918.5,
+      "marketCp": 1.2711288881925078,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-18",
+      "validRows": 3355143,
+      "totalVol": 68453267,
+      "totalPremium": 39063655502,
+      "marketCp": 1.4155587944180918,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-15",
+      "validRows": 3665680,
+      "totalVol": 81467866,
+      "totalPremium": 44766031619.5,
+      "marketCp": 1.3735586852337212,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-14",
+      "validRows": 3406524,
+      "totalVol": 74917874,
+      "totalPremium": 49911310271.5,
+      "marketCp": 1.7588582318700547,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-13",
+      "validRows": 3266356,
+      "totalVol": 69429724,
+      "totalPremium": 42810582747,
+      "marketCp": 1.680042769684477,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-12",
+      "validRows": 3277991,
+      "totalVol": 66522489,
+      "totalPremium": 40577472799,
+      "marketCp": 1.3771308061266503,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-11",
+      "validRows": 3727055,
+      "totalVol": 72239661,
+      "totalPremium": 46531268230,
+      "marketCp": 1.5489100341680453,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-08",
+      "validRows": 3725914,
+      "totalVol": 78164457,
+      "totalPremium": 49137894631,
+      "marketCp": 1.4908054654511744,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-07",
+      "validRows": 3388031,
+      "totalVol": 74315271,
+      "totalPremium": 41203487553,
+      "marketCp": 1.4264554214437146,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-06",
+      "validRows": 3635625,
+      "totalVol": 75748373,
+      "totalPremium": 49554696989,
+      "marketCp": 1.5792239001365707,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-05",
+      "validRows": 3068350,
+      "totalVol": 59741496,
+      "totalPremium": 37738035934,
+      "marketCp": 1.3455142593802123,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-04",
+      "validRows": 3152745,
+      "totalVol": 63842864,
+      "totalPremium": 35505071501,
+      "marketCp": 1.3512883812009964,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-05-01",
+      "validRows": 3442595,
+      "totalVol": 75745786,
+      "totalPremium": 38785095344,
+      "marketCp": 1.4895030304113903,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-30",
+      "validRows": 3274855,
+      "totalVol": 68258138,
+      "totalPremium": 41526032468,
+      "marketCp": 1.426997438534062,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-29",
+      "validRows": 2863832,
+      "totalVol": 56691721,
+      "totalPremium": 29999336413,
+      "marketCp": 1.3650217436476857,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-28",
+      "validRows": 2665461,
+      "totalVol": 53589320,
+      "totalPremium": 27450822423,
+      "marketCp": 1.3339245088004312,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-27",
+      "validRows": 2907893,
+      "totalVol": 58225262,
+      "totalPremium": 30794154674,
+      "marketCp": 1.384969105521618,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-24",
+      "validRows": 3310175,
+      "totalVol": 74658815,
+      "totalPremium": 38285902510.5,
+      "marketCp": 1.3751155644404116,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-23",
+      "validRows": 3133524,
+      "totalVol": 69459182,
+      "totalPremium": 33621623798,
+      "marketCp": 1.2491735420376813,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-22",
+      "validRows": 2998735,
+      "totalVol": 60200573,
+      "totalPremium": 31214331068,
+      "marketCp": 1.4130594577001117,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-21",
+      "validRows": 2965647,
+      "totalVol": 65334638,
+      "totalPremium": 33311007275,
+      "marketCp": 1.226274877826803,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-20",
+      "validRows": 2969927,
+      "totalVol": 60215410,
+      "totalPremium": 29795961746,
+      "marketCp": 1.338721282210991,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-17",
+      "validRows": 3946650,
+      "totalVol": 94611282,
+      "totalPremium": 53233282422,
+      "marketCp": 1.6424015325665362,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-16",
+      "validRows": 3084736,
+      "totalVol": 72114446,
+      "totalPremium": 37041605152.5,
+      "marketCp": 1.5467613556622728,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-15",
+      "validRows": 3237191,
+      "totalVol": 76272814,
+      "totalPremium": 40604437159.5,
+      "marketCp": 1.6424741098539237,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-14",
+      "validRows": 3333649,
+      "totalVol": 76281540,
+      "totalPremium": 42574661448,
+      "marketCp": 1.5195586369357263,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-13",
+      "validRows": 2916313,
+      "totalVol": 61338054,
+      "totalPremium": 28269154344,
+      "marketCp": 1.2449074046963753,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-10",
+      "validRows": 3017910,
+      "totalVol": 68175267,
+      "totalPremium": 30209207066,
+      "marketCp": 1.2732252690564554,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-09",
+      "validRows": 2862029,
+      "totalVol": 64134086,
+      "totalPremium": 33655514778,
+      "marketCp": 1.153377528538073,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-08",
+      "validRows": 3290605,
+      "totalVol": 73938792,
+      "totalPremium": 35603313881,
+      "marketCp": 1.0759282750289965,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-07",
+      "validRows": 2393735,
+      "totalVol": 52054052,
+      "totalPremium": 24686519172,
+      "marketCp": 1.0412792573819833,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-06",
+      "validRows": 2471747,
+      "totalVol": 49758461,
+      "totalPremium": 20925399126,
+      "marketCp": 1.072710008445638,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-02",
+      "validRows": 2741512,
+      "totalVol": 63923816,
+      "totalPremium": 29236427423,
+      "marketCp": 1.0248571217880118,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-04-01",
+      "validRows": 2889889,
+      "totalVol": 67628268,
+      "totalPremium": 39952361767,
+      "marketCp": 0.9429174449811761,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-31",
+      "validRows": 3028438,
+      "totalVol": 66314762,
+      "totalPremium": 38608344739,
+      "marketCp": 1.0843181456300384,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-30",
+      "validRows": 2987595,
+      "totalVol": 63829791,
+      "totalPremium": 40355087558,
+      "marketCp": 1.0600011592587173,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-27",
+      "validRows": 3277920,
+      "totalVol": 75554590,
+      "totalPremium": 47216627955.5,
+      "marketCp": 1.0246601758745324,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-26",
+      "validRows": 2771964,
+      "totalVol": 65276315,
+      "totalPremium": 41391783831,
+      "marketCp": 1.1069967052754939,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-25",
+      "validRows": 2580488,
+      "totalVol": 56652488,
+      "totalPremium": 25876211150,
+      "marketCp": 1.1612824231058831,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-24",
+      "validRows": 2557708,
+      "totalVol": 54047137,
+      "totalPremium": 27497183102,
+      "marketCp": 1.0961621600929854,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-23",
+      "validRows": 3059659,
+      "totalVol": 63416844,
+      "totalPremium": 31992455739,
+      "marketCp": 1.2162105945170696,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-20",
+      "validRows": 3306092,
+      "totalVol": 78058210,
+      "totalPremium": 44322846828,
+      "marketCp": 1.0869429237163428,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-19",
+      "validRows": 2882305,
+      "totalVol": 76849242,
+      "totalPremium": 97429609925,
+      "marketCp": 0.9765404326873579,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-18",
+      "validRows": 2582782,
+      "totalVol": 55729064,
+      "totalPremium": 37726815246,
+      "marketCp": 1.0767744188967958,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-17",
+      "validRows": 2508670,
+      "totalVol": 53852294,
+      "totalPremium": 32570570386,
+      "marketCp": 1.0829994874144226,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-16",
+      "validRows": 2800158,
+      "totalVol": 62475387,
+      "totalPremium": 44770226859,
+      "marketCp": 1.1636458697979142,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-13",
+      "validRows": 3046276,
+      "totalVol": 72348156,
+      "totalPremium": 41107854251,
+      "marketCp": 1.1811968681495746,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-12",
+      "validRows": 2676451,
+      "totalVol": 67139246,
+      "totalPremium": 53991050119,
+      "marketCp": 1.170357242098602,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-11",
+      "validRows": 2522543,
+      "totalVol": 57789727,
+      "totalPremium": 29428045230,
+      "marketCp": 1.2355052677750684,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-10",
+      "validRows": 2763118,
+      "totalVol": 60765947,
+      "totalPremium": 33125842312,
+      "marketCp": 1.103008066233149,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-09",
+      "validRows": 3125184,
+      "totalVol": 69551888,
+      "totalPremium": 41062019629,
+      "marketCp": 1.1361942755601684,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-06",
+      "validRows": 3226728,
+      "totalVol": 76333210,
+      "totalPremium": 41608123875,
+      "marketCp": 1.090733068164043,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-05",
+      "validRows": 2967916,
+      "totalVol": 73709151,
+      "totalPremium": 47624787350,
+      "marketCp": 1.1767961898451569,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-04",
+      "validRows": 2825606,
+      "totalVol": 60420495,
+      "totalPremium": 28571220721,
+      "marketCp": 1.2508477769931043,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-03",
+      "validRows": 3053316,
+      "totalVol": 66968821,
+      "totalPremium": 39126504936,
+      "marketCp": 1.1268437721110136,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-03-02",
+      "validRows": 3008184,
+      "totalVol": 65469990,
+      "totalPremium": 35262502845,
+      "marketCp": 1.151040664235676,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-27",
+      "validRows": 3170171,
+      "totalVol": 75144469,
+      "totalPremium": 48287715412,
+      "marketCp": 1.2649256550871668,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "NFLX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-26",
+      "validRows": 2845538,
+      "totalVol": 69286135,
+      "totalPremium": 50618427495,
+      "marketCp": 1.1987589346026783,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-25",
+      "validRows": 2770858,
+      "totalVol": 57518029,
+      "totalPremium": 27381911504,
+      "marketCp": 1.3547429185189273,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-24",
+      "validRows": 2593086,
+      "totalVol": 53495911,
+      "totalPremium": 27550774184,
+      "marketCp": 1.2243897658274518,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-23",
+      "validRows": 2958837,
+      "totalVol": 61703941,
+      "totalPremium": 35657151170.5,
+      "marketCp": 1.2585347211246478,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-20",
+      "validRows": 3100275,
+      "totalVol": 72509087,
+      "totalPremium": 33279653539,
+      "marketCp": 1.2034091310351183,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-19",
+      "validRows": 2425028,
+      "totalVol": 61641706,
+      "totalPremium": 57888366858,
+      "marketCp": 1.0034818797327252,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-18",
+      "validRows": 2613420,
+      "totalVol": 58296998,
+      "totalPremium": 31067086033,
+      "marketCp": 1.1976590370922877,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-17",
+      "validRows": 2751220,
+      "totalVol": 59266948,
+      "totalPremium": 34640753724.5,
+      "marketCp": 1.1011394633207137,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-13",
+      "validRows": 3053109,
+      "totalVol": 70275110,
+      "totalPremium": 45351034829,
+      "marketCp": 1.3138366954400713,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-12",
+      "validRows": 3101452,
+      "totalVol": 81447493,
+      "totalPremium": 77098813050,
+      "marketCp": 0.9546533581354361,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "SLV"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-11",
+      "validRows": 2750057,
+      "totalVol": 64759307,
+      "totalPremium": 35153853949,
+      "marketCp": 1.3108196689255087,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-10",
+      "validRows": 2515997,
+      "totalVol": 53425240,
+      "totalPremium": 24907459301,
+      "marketCp": 1.2880577455642395,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-09",
+      "validRows": 2941336,
+      "totalVol": 59245081,
+      "totalPremium": 30270829343,
+      "marketCp": 1.3737415621005122,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-06",
+      "validRows": 3529535,
+      "totalVol": 75633658,
+      "totalPremium": 35646244299,
+      "marketCp": 1.322954124013153,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AMZN"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-05",
+      "validRows": 3334348,
+      "totalVol": 79837790,
+      "totalPremium": 63754623226,
+      "marketCp": 1.044869374462163,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IBIT",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-04",
+      "validRows": 3478379,
+      "totalVol": 74845771,
+      "totalPremium": 40079643900,
+      "marketCp": 1.273829261895799,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-03",
+      "validRows": 3326608,
+      "totalVol": 71528883,
+      "totalPremium": 37995286523.5,
+      "marketCp": 1.2624821743321453,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-02-02",
+      "validRows": 3097047,
+      "totalVol": 62447319,
+      "totalPremium": 31829118007,
+      "marketCp": 1.2178284840003175,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-30",
+      "validRows": 3619540,
+      "totalVol": 82405239,
+      "totalPremium": 39969589921,
+      "marketCp": 1.2767026567265076,
+      "topSymbols": [
+        "SPY",
+        "SLV",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-29",
+      "validRows": 3428804,
+      "totalVol": 77704871,
+      "totalPremium": 54531506795,
+      "marketCp": 1.3045060173938667,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-28",
+      "validRows": 2830671,
+      "totalVol": 55488088,
+      "totalPremium": 29988025013,
+      "marketCp": 1.4318990244588925,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SLV",
+        "SPXW",
+        "GLD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-27",
+      "validRows": 2741800,
+      "totalVol": 56416605,
+      "totalPremium": 28883768163,
+      "marketCp": 1.390691835050304,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-26",
+      "validRows": 2931537,
+      "totalVol": 59343284,
+      "totalPremium": 28505132194,
+      "marketCp": 1.2763694890232242,
+      "topSymbols": [
+        "SPY",
+        "SLV",
+        "QQQ",
+        "SPXW",
+        "GLD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-23",
+      "validRows": 3043456,
+      "totalVol": 70558166,
+      "totalPremium": 25781214901,
+      "marketCp": 1.3136516339671251,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-22",
+      "validRows": 2868156,
+      "totalVol": 64797960,
+      "totalPremium": 30510633463,
+      "marketCp": 1.4124656022022037,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-21",
+      "validRows": 3104065,
+      "totalVol": 72497698,
+      "totalPremium": 31470655117,
+      "marketCp": 1.4252064493271477,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "GLD",
+        "SLV"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-20",
+      "validRows": 3261806,
+      "totalVol": 66239925,
+      "totalPremium": 33740670301,
+      "marketCp": 1.3486726580579773,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "VIX",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-16",
+      "validRows": 3208626,
+      "totalVol": 76175593,
+      "totalPremium": 33282831753,
+      "marketCp": 1.3748332485663974,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "WOLF1",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-15",
+      "validRows": 2878614,
+      "totalVol": 72696693,
+      "totalPremium": 62360870878,
+      "marketCp": 1.1385352308818535,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "SLV"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-14",
+      "validRows": 2886904,
+      "totalVol": 69125170,
+      "totalPremium": 37812538681,
+      "marketCp": 1.4355432638095051,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-13",
+      "validRows": 2752874,
+      "totalVol": 61026375,
+      "totalPremium": 34105351440,
+      "marketCp": 1.421870684186765,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-12",
+      "validRows": 2862480,
+      "totalVol": 57861650,
+      "totalPremium": 31770458582,
+      "marketCp": 1.386955647000201,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-09",
+      "validRows": 3041919,
+      "totalVol": 69921153,
+      "totalPremium": 32169178704,
+      "marketCp": 1.4427670378619153,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-08",
+      "validRows": 2613903,
+      "totalVol": 60587715,
+      "totalPremium": 42114013584,
+      "marketCp": 1.3020130474615939,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-07",
+      "validRows": 2593329,
+      "totalVol": 56821167,
+      "totalPremium": 25708037090,
+      "marketCp": 1.3691551095938972,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-06",
+      "validRows": 2814928,
+      "totalVol": 62486433,
+      "totalPremium": 31338129109.5,
+      "marketCp": 1.2991137438960454,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-05",
+      "validRows": 3013609,
+      "totalVol": 60821042,
+      "totalPremium": 38446033664,
+      "marketCp": 1.4896228060933068,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "SLV"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2026-01-02",
+      "validRows": 2983181,
+      "totalVol": 63126675,
+      "totalPremium": 27145340269,
+      "marketCp": 1.485336901362204,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-12-31",
+      "validRows": 1961201,
+      "totalVol": 48765444,
+      "totalPremium": 42922656682,
+      "marketCp": 1.37449319408229,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-30",
+      "validRows": 1915998,
+      "totalVol": 42112503,
+      "totalPremium": 29727500396,
+      "marketCp": 1.4492112856856383,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-29",
+      "validRows": 2176311,
+      "totalVol": 45479408,
+      "totalPremium": 27825019200,
+      "marketCp": 1.401347982661915,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-26",
+      "validRows": 2244952,
+      "totalVol": 49518121,
+      "totalPremium": 23914945332,
+      "marketCp": 1.4913386472503924,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SLV",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-24",
+      "validRows": 1336571,
+      "totalVol": 31103756,
+      "totalPremium": 26342813420,
+      "marketCp": 1.3299046172833477,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-23",
+      "validRows": 2174793,
+      "totalVol": 47949481,
+      "totalPremium": 27739492362,
+      "marketCp": 1.305456037362351,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-22",
+      "validRows": 2633842,
+      "totalVol": 52827647,
+      "totalPremium": 27147670846,
+      "marketCp": 1.4668905474611562,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-19",
+      "validRows": 2902378,
+      "totalVol": 76078481,
+      "totalPremium": 61605437300,
+      "marketCp": 1.343435225516404,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-18",
+      "validRows": 2560773,
+      "totalVol": 72798119,
+      "totalPremium": 78984388369,
+      "marketCp": 1.304221464953611,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-17",
+      "validRows": 2587361,
+      "totalVol": 62491191,
+      "totalPremium": 36562317017,
+      "marketCp": 1.4397930748209251,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-16",
+      "validRows": 2362268,
+      "totalVol": 55192532,
+      "totalPremium": 33611902277,
+      "marketCp": 1.2680368668321134,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-15",
+      "validRows": 2626506,
+      "totalVol": 75183768,
+      "totalPremium": 46798830233,
+      "marketCp": 2.0387793562677867,
+      "topSymbols": [
+        "SPY",
+        "EEM",
+        "QQQ",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-12",
+      "validRows": 3116837,
+      "totalVol": 78445276,
+      "totalPremium": 42778707287,
+      "marketCp": 1.5768759595909692,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-11",
+      "validRows": 2762926,
+      "totalVol": 66696373,
+      "totalPremium": 36445200723,
+      "marketCp": 1.6032016984882773,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "VALE",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-10",
+      "validRows": 2522850,
+      "totalVol": 52035256,
+      "totalPremium": 30221104338,
+      "marketCp": 1.4551388395769171,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-09",
+      "validRows": 2277500,
+      "totalVol": 46143364,
+      "totalPremium": 20961770309,
+      "marketCp": 1.463410372379741,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "SLV",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-08",
+      "validRows": 2509395,
+      "totalVol": 51345456,
+      "totalPremium": 24532709629,
+      "marketCp": 1.4927777570365062,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-05",
+      "validRows": 2842070,
+      "totalVol": 66633849,
+      "totalPremium": 31571501793,
+      "marketCp": 1.4997691514192246,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-04",
+      "validRows": 2684793,
+      "totalVol": 61878642,
+      "totalPremium": 36509089045,
+      "marketCp": 1.5299771667411748,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-03",
+      "validRows": 2525626,
+      "totalVol": 54503619,
+      "totalPremium": 23211491131,
+      "marketCp": 1.4056413000617127,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-02",
+      "validRows": 2530065,
+      "totalVol": 55827453,
+      "totalPremium": 23601834662,
+      "marketCp": 1.4802154807159447,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-12-01",
+      "validRows": 2580760,
+      "totalVol": 53321936,
+      "totalPremium": 27375038195,
+      "marketCp": 1.3509826106793343,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-28",
+      "validRows": 1800891,
+      "totalVol": 39368800,
+      "totalPremium": 15430369820,
+      "marketCp": 1.7332730842431272,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-26",
+      "validRows": 2682224,
+      "totalVol": 62071874,
+      "totalPremium": 29226141198,
+      "marketCp": 1.4214576883427203,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-25",
+      "validRows": 2640112,
+      "totalVol": 61032150,
+      "totalPremium": 31295698151,
+      "marketCp": 1.2559316196249601,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-24",
+      "validRows": 2847626,
+      "totalVol": 59769222,
+      "totalPremium": 28655546379,
+      "marketCp": 1.3862706643468796,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-21",
+      "validRows": 3430076,
+      "totalVol": 88397063,
+      "totalPremium": 42327225767,
+      "marketCp": 1.1811646473773585,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "OPEN1",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-20",
+      "validRows": 3432294,
+      "totalVol": 92009126,
+      "totalPremium": 71391653883,
+      "marketCp": 1.047976207013654,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-19",
+      "validRows": 2599529,
+      "totalVol": 58316150,
+      "totalPremium": 34406445763.5,
+      "marketCp": 1.2898835243272797,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-18",
+      "validRows": 2718496,
+      "totalVol": 61566970,
+      "totalPremium": 37604308920,
+      "marketCp": 1.2139453199434291,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "VIX"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-17",
+      "validRows": 2843568,
+      "totalVol": 63570525,
+      "totalPremium": 35627283152,
+      "marketCp": 1.205687949326707,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-14",
+      "validRows": 3077723,
+      "totalVol": 72481525,
+      "totalPremium": 33462900142,
+      "marketCp": 1.2792632071923329,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-13",
+      "validRows": 3099438,
+      "totalVol": 77578856,
+      "totalPremium": 48661138131.5,
+      "marketCp": 1.3460625078532107,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-12",
+      "validRows": 2622572,
+      "totalVol": 58963537,
+      "totalPremium": 29029673997,
+      "marketCp": 1.6287636635348688,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AMD"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-11",
+      "validRows": 2441417,
+      "totalVol": 52482775,
+      "totalPremium": 26066773155,
+      "marketCp": 1.456714170615395,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-10",
+      "validRows": 3026000,
+      "totalVol": 61062601,
+      "totalPremium": 26035162551,
+      "marketCp": 1.5427770281499578,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-07",
+      "validRows": 3537660,
+      "totalVol": 81377824,
+      "totalPremium": 49459623402,
+      "marketCp": 1.2669894691929817,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-06",
+      "validRows": 3099439,
+      "totalVol": 72473945,
+      "totalPremium": 44173167592.5,
+      "marketCp": 1.3392910297284562,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-05",
+      "validRows": 2809706,
+      "totalVol": 58748643,
+      "totalPremium": 27956331652,
+      "marketCp": 1.4643031880220774,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-04",
+      "validRows": 2947351,
+      "totalVol": 63758837,
+      "totalPremium": 32726179257,
+      "marketCp": 1.3363899705333198,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IBIT"
+      ],
+      "rebuilt": true
+    },
+    {
+      "date": "2025-11-03",
+      "validRows": 2956025,
+      "totalVol": 56280542,
+      "totalPremium": 31134072663,
+      "marketCp": 1.4018514904458828,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-31",
+      "validRows": 3241126,
+      "totalVol": 69920088,
+      "totalPremium": 33662026335.5,
+      "marketCp": 1.408680830693445,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-30",
+      "validRows": 3251099,
+      "totalVol": 66277060,
+      "totalPremium": 38992128681,
+      "marketCp": 1.4061047487607357,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "META"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-29",
+      "validRows": 3194473,
+      "totalVol": 61681471,
+      "totalPremium": 34426571757,
+      "marketCp": 1.570891153907055,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-28",
+      "validRows": 3078287,
+      "totalVol": 65507055,
+      "totalPremium": 31889019464,
+      "marketCp": 1.6486552305064404,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-27",
+      "validRows": 3255629,
+      "totalVol": 64414746,
+      "totalPremium": 32464336337,
+      "marketCp": 1.619160522705424,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "ASST"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-24",
+      "validRows": 3313790,
+      "totalVol": 77033243,
+      "totalPremium": 29167981634,
+      "marketCp": 1.4309027086273154,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-23",
+      "validRows": 2805442,
+      "totalVol": 62801782,
+      "totalPremium": 27057445289,
+      "marketCp": 1.4350477017349728,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-22",
+      "validRows": 3068812,
+      "totalVol": 66486375,
+      "totalPremium": 26810212036,
+      "marketCp": 1.4023140868300519,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "BYND",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-21",
+      "validRows": 2881703,
+      "totalVol": 59567382,
+      "totalPremium": 23737235658,
+      "marketCp": 1.4208253121597787,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "BYND",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-20",
+      "validRows": 3040364,
+      "totalVol": 58816754,
+      "totalPremium": 26132028117,
+      "marketCp": 1.469066912383587,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AAPL",
+        "BYND"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-17",
+      "validRows": 3495041,
+      "totalVol": 81143502,
+      "totalPremium": 36631418064,
+      "marketCp": 1.232928657018248,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-16",
+      "validRows": 3453437,
+      "totalVol": 82023564,
+      "totalPremium": 40069630421,
+      "marketCp": 1.3343968389280103,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-15",
+      "validRows": 3237557,
+      "totalVol": 73201812,
+      "totalPremium": 32282737633,
+      "marketCp": 1.6161753042809968,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-14",
+      "validRows": 3200382,
+      "totalVol": 68816441,
+      "totalPremium": 30581313523,
+      "marketCp": 1.5690741689602683,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-13",
+      "validRows": 3175975,
+      "totalVol": 63101771,
+      "totalPremium": 29280410898,
+      "marketCp": 1.5993345725481312,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-10",
+      "validRows": 4328403,
+      "totalVol": 107610225,
+      "totalPremium": 45031411720,
+      "marketCp": 1.2794621776882489,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-09",
+      "validRows": 3161978,
+      "totalVol": 69934632,
+      "totalPremium": 30672707469,
+      "marketCp": 1.5574344995651954,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-08",
+      "validRows": 3145732,
+      "totalVol": 65687201,
+      "totalPremium": 29953658660,
+      "marketCp": 1.719708908773913,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AMD",
+        "GLD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-07",
+      "validRows": 3159027,
+      "totalVol": 69111922,
+      "totalPremium": 27762891015,
+      "marketCp": 1.5575542689892754,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-06",
+      "validRows": 3482876,
+      "totalVol": 67100408,
+      "totalPremium": 30246812018,
+      "marketCp": 1.778528753539704,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AMD",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-03",
+      "validRows": 3639320,
+      "totalVol": 85402751,
+      "totalPremium": 33751464760,
+      "marketCp": 1.537367203261939,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-02",
+      "validRows": 3192288,
+      "totalVol": 66847292,
+      "totalPremium": 29682966750,
+      "marketCp": 1.6497796392039146,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-10-01",
+      "validRows": 3109564,
+      "totalVol": 64267569,
+      "totalPremium": 27299273860.5,
+      "marketCp": 1.677647687313582,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-30",
+      "validRows": 2749552,
+      "totalVol": 60069553,
+      "totalPremium": 29026126375,
+      "marketCp": 1.4888632381640248,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-29",
+      "validRows": 2937883,
+      "totalVol": 57989292,
+      "totalPremium": 25731565126,
+      "marketCp": 1.6594856467196846,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-26",
+      "validRows": 3034128,
+      "totalVol": 68163076,
+      "totalPremium": 22593012891,
+      "marketCp": 1.538516639158621,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-25",
+      "validRows": 3075314,
+      "totalVol": 70018619,
+      "totalPremium": 29686325535.5,
+      "marketCp": 1.4050360084133267,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-24",
+      "validRows": 2828490,
+      "totalVol": 61286410,
+      "totalPremium": 25885106237,
+      "marketCp": 1.531391882830623,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-23",
+      "validRows": 3072212,
+      "totalVol": 65583820,
+      "totalPremium": 28688688893,
+      "marketCp": 1.5413637299621576,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-22",
+      "validRows": 3385741,
+      "totalVol": 69416550,
+      "totalPremium": 30110772296,
+      "marketCp": 1.6559425075799705,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-19",
+      "validRows": 3478395,
+      "totalVol": 79037750,
+      "totalPremium": 34526140923,
+      "marketCp": 1.7021913980686372,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-18",
+      "validRows": 3323514,
+      "totalVol": 79710975,
+      "totalPremium": 59154999591,
+      "marketCp": 1.7182855306622846,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "INTC",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-17",
+      "validRows": 2945874,
+      "totalVol": 67080546,
+      "totalPremium": 29281982647,
+      "marketCp": 1.482350990767491,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-16",
+      "validRows": 2580913,
+      "totalVol": 55092500,
+      "totalPremium": 26513365566,
+      "marketCp": 1.683554023594525,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-15",
+      "validRows": 2922127,
+      "totalVol": 62390381,
+      "totalPremium": 48917111444,
+      "marketCp": 1.8205789977236135,
+      "topSymbols": [
+        "SPY",
+        "IWM",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-12",
+      "validRows": 3030727,
+      "totalVol": 74328112,
+      "totalPremium": 40857816812,
+      "marketCp": 1.7178943093643435,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-11",
+      "validRows": 2922468,
+      "totalVol": 67036871,
+      "totalPremium": 31405697242,
+      "marketCp": 1.4793105671158766,
+      "topSymbols": [
+        "SPY",
+        "OPEN",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-10",
+      "validRows": 2848334,
+      "totalVol": 64412223,
+      "totalPremium": 26936889773,
+      "marketCp": 1.575508269471316,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-09",
+      "validRows": 2470864,
+      "totalVol": 52927478,
+      "totalPremium": 20037558200,
+      "marketCp": 1.4452218790011635,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-08",
+      "validRows": 2637322,
+      "totalVol": 52720442,
+      "totalPremium": 20330329280,
+      "marketCp": 1.4630163811641,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-05",
+      "validRows": 3037075,
+      "totalVol": 74338951,
+      "totalPremium": 24797246506,
+      "marketCp": 1.4824089591049576,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-04",
+      "validRows": 2563128,
+      "totalVol": 57622875,
+      "totalPremium": 23065148233,
+      "marketCp": 1.3508497579647176,
+      "topSymbols": [
+        "SPY",
+        "SPXW",
+        "QQQ",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-03",
+      "validRows": 2442117,
+      "totalVol": 53149820,
+      "totalPremium": 20714505918,
+      "marketCp": 1.5331541674745144,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-09-02",
+      "validRows": 2667046,
+      "totalVol": 53789364,
+      "totalPremium": 21007815458,
+      "marketCp": 1.3525141824955917,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-29",
+      "validRows": 2795480,
+      "totalVol": 65504885,
+      "totalPremium": 22135838348,
+      "marketCp": 1.5547449796082202,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-28",
+      "validRows": 2534549,
+      "totalVol": 57408554,
+      "totalPremium": 25143308609,
+      "marketCp": 1.4291013930597882,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-27",
+      "validRows": 2232100,
+      "totalVol": 46331199,
+      "totalPremium": 17674631723,
+      "marketCp": 1.5622991740075771,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "WBA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-26",
+      "validRows": 2147292,
+      "totalVol": 43522642,
+      "totalPremium": 16472620162,
+      "marketCp": 1.5097990979342355,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-25",
+      "validRows": 2405687,
+      "totalVol": 48227212,
+      "totalPremium": 17156683771,
+      "marketCp": 1.4826777528609072,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "OPEN"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-22",
+      "validRows": 3192910,
+      "totalVol": 76014081,
+      "totalPremium": 23960258579,
+      "marketCp": 1.5128601050742934,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-21",
+      "validRows": 2087103,
+      "totalVol": 48747050,
+      "totalPremium": 20735454586,
+      "marketCp": 1.1670034356751338,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-20",
+      "validRows": 2647146,
+      "totalVol": 61772793,
+      "totalPremium": 22963985564.5,
+      "marketCp": 1.2519709596739343,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "PLTR"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-19",
+      "validRows": 2639962,
+      "totalVol": 56359884,
+      "totalPremium": 19348378806,
+      "marketCp": 1.422112714080867,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-18",
+      "validRows": 2507114,
+      "totalVol": 46824611,
+      "totalPremium": 16650300188,
+      "marketCp": 1.5896210444557979,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "OPEN"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-15",
+      "validRows": 2963922,
+      "totalVol": 67166727,
+      "totalPremium": 23528939199.5,
+      "marketCp": 1.635534854439737,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-14",
+      "validRows": 2569784,
+      "totalVol": 62734020,
+      "totalPremium": 27586995046,
+      "marketCp": 1.3848792605363625,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-13",
+      "validRows": 2811346,
+      "totalVol": 60916193,
+      "totalPremium": 26183841743,
+      "marketCp": 1.5900640515419242,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-12",
+      "validRows": 2716228,
+      "totalVol": 57769859,
+      "totalPremium": 24006242170.5,
+      "marketCp": 1.4573949754593822,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-11",
+      "validRows": 2654066,
+      "totalVol": 53933998,
+      "totalPremium": 23339284448,
+      "marketCp": 1.4796631659710056,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-08",
+      "validRows": 2917888,
+      "totalVol": 65675670,
+      "totalPremium": 24871922414,
+      "marketCp": 1.4453510116165926,
+      "topSymbols": [
+        "SPY",
+        "AAPL",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-07",
+      "validRows": 2771180,
+      "totalVol": 62352105,
+      "totalPremium": 32158579091.5,
+      "marketCp": 1.4446525432859443,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-06",
+      "validRows": 2526972,
+      "totalVol": 55146365,
+      "totalPremium": 20722267129.5,
+      "marketCp": 1.4280000986233674,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AAPL",
+        "AMD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-05",
+      "validRows": 2370812,
+      "totalVol": 51338341,
+      "totalPremium": 21435782205,
+      "marketCp": 1.291898510883008,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "PLTR"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-04",
+      "validRows": 2545353,
+      "totalVol": 48894850,
+      "totalPremium": 21130551180,
+      "marketCp": 1.3057215551273096,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-08-01",
+      "validRows": 3253175,
+      "totalVol": 76480077,
+      "totalPremium": 35153696519,
+      "marketCp": 1.1933160367060016,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-31",
+      "validRows": 2824662,
+      "totalVol": 64580432,
+      "totalPremium": 39234255577,
+      "marketCp": 1.3258774537293763,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-30",
+      "validRows": 2409570,
+      "totalVol": 50927278,
+      "totalPremium": 21665331324,
+      "marketCp": 1.4052516349784314,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-29",
+      "validRows": 2461172,
+      "totalVol": 52393746,
+      "totalPremium": 21813798938,
+      "marketCp": 1.4085241592546291,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AMD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-28",
+      "validRows": 2394895,
+      "totalVol": 46662065,
+      "totalPremium": 21989463554,
+      "marketCp": 1.5308016276684104,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-25",
+      "validRows": 2610224,
+      "totalVol": 57984831,
+      "totalPremium": 20662511753.5,
+      "marketCp": 1.420300202415073,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-24",
+      "validRows": 2538990,
+      "totalVol": 58495958,
+      "totalPremium": 31204114088,
+      "marketCp": 1.4240881835644748,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-23",
+      "validRows": 2598444,
+      "totalVol": 56128760,
+      "totalPremium": 18947354511,
+      "marketCp": 1.5392389624584248,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-22",
+      "validRows": 2474746,
+      "totalVol": 53109438,
+      "totalPremium": 18305908019,
+      "marketCp": 1.5192080618926307,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "OPEN"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-21",
+      "validRows": 2778316,
+      "totalVol": 57643517,
+      "totalPremium": 23265203988,
+      "marketCp": 1.5011513315540257,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "OPEN",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-18",
+      "validRows": 2881956,
+      "totalVol": 65648239,
+      "totalPremium": 25707773303,
+      "marketCp": 1.583336845427747,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-17",
+      "validRows": 2678385,
+      "totalVol": 60491650,
+      "totalPremium": 27386013294,
+      "marketCp": 1.5358521524077258,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-16",
+      "validRows": 2486708,
+      "totalVol": 57284968,
+      "totalPremium": 23112427278,
+      "marketCp": 1.4529135606651873,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-15",
+      "validRows": 2442982,
+      "totalVol": 56637521,
+      "totalPremium": 22869928968.5,
+      "marketCp": 1.498095295391968,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-14",
+      "validRows": 2341964,
+      "totalVol": 46466392,
+      "totalPremium": 19052937290,
+      "marketCp": 1.4606263651460136,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-11",
+      "validRows": 2572267,
+      "totalVol": 59352337,
+      "totalPremium": 20779907243,
+      "marketCp": 1.5066469774870999,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-10",
+      "validRows": 2400251,
+      "totalVol": 52768058,
+      "totalPremium": 25044200945.5,
+      "marketCp": 1.5910170840582016,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-09",
+      "validRows": 2207469,
+      "totalVol": 49982375,
+      "totalPremium": 21351592748.5,
+      "marketCp": 1.5756464872103173,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-08",
+      "validRows": 2165163,
+      "totalVol": 45495732,
+      "totalPremium": 17814019270,
+      "marketCp": 1.5035652738219112,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-07",
+      "validRows": 2380866,
+      "totalVol": 49078162,
+      "totalPremium": 22318666981,
+      "marketCp": 1.337801537319269,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-03",
+      "validRows": 1794790,
+      "totalVol": 42971337,
+      "totalPremium": 18054112599,
+      "marketCp": 1.6544927235063367,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-02",
+      "validRows": 2416437,
+      "totalVol": 53687695,
+      "totalPremium": 24587233892,
+      "marketCp": 1.6238922266604565,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-07-01",
+      "validRows": 2490724,
+      "totalVol": 54775867,
+      "totalPremium": 22194127391,
+      "marketCp": 1.5274770590387148,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-30",
+      "validRows": 2420407,
+      "totalVol": 53021500,
+      "totalPremium": 25078700891,
+      "marketCp": 1.6477672767295457,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-27",
+      "validRows": 2777021,
+      "totalVol": 65052477,
+      "totalPremium": 27320759682,
+      "marketCp": 1.491909913589371,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-26",
+      "validRows": 2410207,
+      "totalVol": 53225153,
+      "totalPremium": 26989594028,
+      "marketCp": 1.5345940980056743,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-25",
+      "validRows": 2232423,
+      "totalVol": 50606506,
+      "totalPremium": 21802056915,
+      "marketCp": 1.529313953815567,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-24",
+      "validRows": 2569833,
+      "totalVol": 53099828,
+      "totalPremium": 24167459628,
+      "marketCp": 1.3767773686017204,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-23",
+      "validRows": 2657958,
+      "totalVol": 54316571,
+      "totalPremium": 26458451359.5,
+      "marketCp": 1.2396006513559077,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-20",
+      "validRows": 2693121,
+      "totalVol": 61002355,
+      "totalPremium": 29717584942,
+      "marketCp": 1.4023349715706446,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-18",
+      "validRows": 2196119,
+      "totalVol": 53410205,
+      "totalPremium": 45825613995,
+      "marketCp": 1.3479617102151593,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-17",
+      "validRows": 2189478,
+      "totalVol": 51264782,
+      "totalPremium": 31692072683,
+      "marketCp": 1.1675438847583068,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-16",
+      "validRows": 2313834,
+      "totalVol": 50106238,
+      "totalPremium": 32871171530,
+      "marketCp": 1.349601020828472,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "AMD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-13",
+      "validRows": 2687451,
+      "totalVol": 69856505,
+      "totalPremium": 36716333282,
+      "marketCp": 1.516274566017276,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-12",
+      "validRows": 2106143,
+      "totalVol": 47948481,
+      "totalPremium": 25033911544,
+      "marketCp": 1.288638537684045,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-11",
+      "validRows": 2386686,
+      "totalVol": 55057472,
+      "totalPremium": 27615984644,
+      "marketCp": 1.6240898313041696,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-10",
+      "validRows": 2280693,
+      "totalVol": 47597018,
+      "totalPremium": 20273629734,
+      "marketCp": 1.5162823447786065,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-09",
+      "validRows": 2370781,
+      "totalVol": 47227984,
+      "totalPremium": 20128218308,
+      "marketCp": 1.5578978046147356,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-06",
+      "validRows": 2568023,
+      "totalVol": 59692748,
+      "totalPremium": 23216158186,
+      "marketCp": 1.3305592014823064,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-05",
+      "validRows": 2570746,
+      "totalVol": 62259297,
+      "totalPremium": 34736063336,
+      "marketCp": 1.2789938344577436,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-04",
+      "validRows": 2156107,
+      "totalVol": 45619620,
+      "totalPremium": 20327416440,
+      "marketCp": 1.4643334459992898,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-03",
+      "validRows": 2291651,
+      "totalVol": 47373533,
+      "totalPremium": 20827796777,
+      "marketCp": 1.385387361894383,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-06-02",
+      "validRows": 2190195,
+      "totalVol": 43380049,
+      "totalPremium": 18650250179,
+      "marketCp": 1.3268464025643556,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-30",
+      "validRows": 2514005,
+      "totalVol": 59582511,
+      "totalPremium": 23028235399,
+      "marketCp": 1.317144842516626,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-29",
+      "validRows": 2196340,
+      "totalVol": 50877927,
+      "totalPremium": 26055716544,
+      "marketCp": 1.3746250058574603,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-28",
+      "validRows": 2043641,
+      "totalVol": 42640631,
+      "totalPremium": 19061273556,
+      "marketCp": 1.451265070328824,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-27",
+      "validRows": 2469207,
+      "totalVol": 48222888,
+      "totalPremium": 21835862944,
+      "marketCp": 1.4334178384883598,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-23",
+      "validRows": 2456399,
+      "totalVol": 54065452,
+      "totalPremium": 20962849899,
+      "marketCp": 1.306238826149821,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-22",
+      "validRows": 2247107,
+      "totalVol": 53029059,
+      "totalPremium": 24348719972,
+      "marketCp": 1.3641007582197537,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-21",
+      "validRows": 2554251,
+      "totalVol": 60461775,
+      "totalPremium": 22969417935,
+      "marketCp": 1.280234088611987,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-20",
+      "validRows": 2095391,
+      "totalVol": 44506652,
+      "totalPremium": 17877360546,
+      "marketCp": 1.5205943975844423,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-19",
+      "validRows": 2244731,
+      "totalVol": 45050115,
+      "totalPremium": 21159792042,
+      "marketCp": 1.3015522896018739,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-16",
+      "validRows": 2651463,
+      "totalVol": 59440231,
+      "totalPremium": 28032424384,
+      "marketCp": 1.6644829257917044,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-15",
+      "validRows": 2431127,
+      "totalVol": 58719801,
+      "totalPremium": 35361312530,
+      "marketCp": 1.2867983989552971,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-14",
+      "validRows": 2540756,
+      "totalVol": 58943018,
+      "totalPremium": 31764986437,
+      "marketCp": 1.5815967939733706,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-13",
+      "validRows": 2877927,
+      "totalVol": 66646235,
+      "totalPremium": 32452054480.5,
+      "marketCp": 1.5068793558313984,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-12",
+      "validRows": 2959447,
+      "totalVol": 63801304,
+      "totalPremium": 30806757047,
+      "marketCp": 1.4075120690113192,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-09",
+      "validRows": 2344679,
+      "totalVol": 56743868,
+      "totalPremium": 19454862558,
+      "marketCp": 1.4851941098169819,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-08",
+      "validRows": 2617439,
+      "totalVol": 61544646,
+      "totalPremium": 24954850678.5,
+      "marketCp": 1.472473452645343,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-07",
+      "validRows": 2079903,
+      "totalVol": 46166105,
+      "totalPremium": 18662199198,
+      "marketCp": 1.3672108053190182,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "GOOGL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-06",
+      "validRows": 1978704,
+      "totalVol": 44593505,
+      "totalPremium": 17359382066,
+      "marketCp": 1.2108355047048822,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "PLTR",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-05",
+      "validRows": 2070230,
+      "totalVol": 41407771,
+      "totalPremium": 17380091702,
+      "marketCp": 1.1996237012039457,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-02",
+      "validRows": 2762583,
+      "totalVol": 62708364,
+      "totalPremium": 25056063998,
+      "marketCp": 1.3793493647206703,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-05-01",
+      "validRows": 2455710,
+      "totalVol": 53232700,
+      "totalPremium": 26842504221,
+      "marketCp": 1.3145151304132472,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-30",
+      "validRows": 2097553,
+      "totalVol": 48971690,
+      "totalPremium": 22033572790,
+      "marketCp": 1.1446944818000027,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-29",
+      "validRows": 1928698,
+      "totalVol": 43463731,
+      "totalPremium": 19421814560,
+      "marketCp": 1.219293255091835,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-28",
+      "validRows": 2102430,
+      "totalVol": 45539278,
+      "totalPremium": 20053316497,
+      "marketCp": 1.2392645379449736,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-25",
+      "validRows": 2484103,
+      "totalVol": 61289899,
+      "totalPremium": 24693189357,
+      "marketCp": 1.3744740864409946,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "NVDA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-24",
+      "validRows": 2327409,
+      "totalVol": 51654051,
+      "totalPremium": 24588859811,
+      "marketCp": 1.1622454830613387,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-23",
+      "validRows": 2554893,
+      "totalVol": 58368504,
+      "totalPremium": 27294672268,
+      "marketCp": 1.1834480000233425,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-22",
+      "validRows": 2302170,
+      "totalVol": 49881755,
+      "totalPremium": 26625949018,
+      "marketCp": 1.289747689515629,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-21",
+      "validRows": 2257909,
+      "totalVol": 46652265,
+      "totalPremium": 26820914401.5,
+      "marketCp": 1.1062485092751024,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-17",
+      "validRows": 2233242,
+      "totalVol": 54705420,
+      "totalPremium": 24787775737,
+      "marketCp": 1.1896680243798379,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-16",
+      "validRows": 2342467,
+      "totalVol": 59423282,
+      "totalPremium": 40076102347.5,
+      "marketCp": 0.9526815356259261,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-15",
+      "validRows": 1912055,
+      "totalVol": 44755997,
+      "totalPremium": 21914372231,
+      "marketCp": 1.0913240372612325,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-14",
+      "validRows": 2299180,
+      "totalVol": 50847632,
+      "totalPremium": 25974326894,
+      "marketCp": 1.173464570257832,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-11",
+      "validRows": 2627356,
+      "totalVol": 62294767,
+      "totalPremium": 31456757169.5,
+      "marketCp": 1.3897688661535303,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-10",
+      "validRows": 2826900,
+      "totalVol": 70153498,
+      "totalPremium": 45699359953.5,
+      "marketCp": 0.9475072608694843,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-09",
+      "validRows": 3452525,
+      "totalVol": 79878550,
+      "totalPremium": 58585676716.5,
+      "marketCp": 1.1281144986879275,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-08",
+      "validRows": 2983339,
+      "totalVol": 66484081,
+      "totalPremium": 51474404101,
+      "marketCp": 0.9348920559192553,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-07",
+      "validRows": 3127702,
+      "totalVol": 63794474,
+      "totalPremium": 65453468227,
+      "marketCp": 0.9935902708367604,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-04",
+      "validRows": 3704972,
+      "totalVol": 99166992,
+      "totalPremium": 74818494699.5,
+      "marketCp": 0.9029135416851161,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-03",
+      "validRows": 2979460,
+      "totalVol": 74698861,
+      "totalPremium": 47613592060.5,
+      "marketCp": 0.9329993325228241,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-02",
+      "validRows": 1997743,
+      "totalVol": 45587381,
+      "totalPremium": 18986964211,
+      "marketCp": 1.1908893272521248,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-04-01",
+      "validRows": 1914205,
+      "totalVol": 44951059,
+      "totalPremium": 18671340249,
+      "marketCp": 1.1542019030523676,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-31",
+      "validRows": 2290221,
+      "totalVol": 52890313,
+      "totalPremium": 25732675621,
+      "marketCp": 1.0797174290613722,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-28",
+      "validRows": 2505148,
+      "totalVol": 62717740,
+      "totalPremium": 26111417618.5,
+      "marketCp": 1.0968870970497522,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-27",
+      "validRows": 1974807,
+      "totalVol": 50468097,
+      "totalPremium": 19709219966,
+      "marketCp": 1.2023786499027636,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-26",
+      "validRows": 2052883,
+      "totalVol": 50805780,
+      "totalPremium": 18111036664,
+      "marketCp": 1.1944455830555207,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-25",
+      "validRows": 1867458,
+      "totalVol": 42648261,
+      "totalPremium": 18775511864,
+      "marketCp": 1.311247187913088,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-24",
+      "validRows": 2423393,
+      "totalVol": 52182239,
+      "totalPremium": 21880665302.5,
+      "marketCp": 1.4157760630011809,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-21",
+      "validRows": 2201530,
+      "totalVol": 55015183,
+      "totalPremium": 22137280924,
+      "marketCp": 1.3311343385263594,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-20",
+      "validRows": 1965579,
+      "totalVol": 53683582,
+      "totalPremium": 30739009699,
+      "marketCp": 1.0564915943450255,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-19",
+      "validRows": 2023020,
+      "totalVol": 49176539,
+      "totalPremium": 22905932611,
+      "marketCp": 1.295006409016099,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-18",
+      "validRows": 1860084,
+      "totalVol": 44316728,
+      "totalPremium": 20682244064,
+      "marketCp": 1.3541287518775458,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-17",
+      "validRows": 2191306,
+      "totalVol": 50764138,
+      "totalPremium": 20275598049,
+      "marketCp": 1.2771606086018608,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-14",
+      "validRows": 2399005,
+      "totalVol": 62797586,
+      "totalPremium": 31750185032,
+      "marketCp": 1.2447795252223186,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-13",
+      "validRows": 2225370,
+      "totalVol": 58597549,
+      "totalPremium": 34262887437,
+      "marketCp": 1.0843804225948606,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-12",
+      "validRows": 2214293,
+      "totalVol": 53814439,
+      "totalPremium": 24962879586,
+      "marketCp": 1.2218472931949123,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-11",
+      "validRows": 2485570,
+      "totalVol": 60108446,
+      "totalPremium": 36293236022,
+      "marketCp": 1.1754166568044746,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-10",
+      "validRows": 2950880,
+      "totalVol": 68230014,
+      "totalPremium": 40619551949,
+      "marketCp": 1.18972466376276,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-07",
+      "validRows": 2861000,
+      "totalVol": 70029767,
+      "totalPremium": 31022139480,
+      "marketCp": 1.2257831728452406,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-06",
+      "validRows": 2507048,
+      "totalVol": 62264417,
+      "totalPremium": 34982571839,
+      "marketCp": 1.1809882734835335,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-05",
+      "validRows": 2308268,
+      "totalVol": 54365435,
+      "totalPremium": 24846814258,
+      "marketCp": 1.3501039890540023,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-04",
+      "validRows": 2939246,
+      "totalVol": 70024590,
+      "totalPremium": 37163400883,
+      "marketCp": 1.138718278254665,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-03-03",
+      "validRows": 2639181,
+      "totalVol": 60288053,
+      "totalPremium": 25140379754,
+      "marketCp": 1.1921888867524246,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-28",
+      "validRows": 2643898,
+      "totalVol": 67554783,
+      "totalPremium": 26316989740,
+      "marketCp": 1.2063066115992367,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-27",
+      "validRows": 2541416,
+      "totalVol": 65425337,
+      "totalPremium": 29921693590,
+      "marketCp": 1.1351497987927435,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-26",
+      "validRows": 2419835,
+      "totalVol": 54722271,
+      "totalPremium": 22448476902,
+      "marketCp": 1.36187269568352,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-25",
+      "validRows": 2774341,
+      "totalVol": 62632824,
+      "totalPremium": 28603695330,
+      "marketCp": 1.222747042421147,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-24",
+      "validRows": 2611960,
+      "totalVol": 55316411,
+      "totalPremium": 22357522222,
+      "marketCp": 1.2329550734359682,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-21",
+      "validRows": 3239676,
+      "totalVol": 80538775,
+      "totalPremium": 29903685501.5,
+      "marketCp": 1.3014760275508073,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-20",
+      "validRows": 2572151,
+      "totalVol": 60625589,
+      "totalPremium": 23324794809.5,
+      "marketCp": 1.4808710434685715,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "PLTR",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-19",
+      "validRows": 2413334,
+      "totalVol": 50987706,
+      "totalPremium": 19224115077,
+      "marketCp": 1.4583832059463246,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SMCI",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-18",
+      "validRows": 2623892,
+      "totalVol": 54475992,
+      "totalPremium": 18606725013,
+      "marketCp": 1.6679415742454173,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "INTC"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-14",
+      "validRows": 2717032,
+      "totalVol": 63695883,
+      "totalPremium": 20388123809,
+      "marketCp": 1.7083459865628443,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-13",
+      "validRows": 2591984,
+      "totalVol": 58962776,
+      "totalPremium": 23341116577,
+      "marketCp": 1.479129620924618,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-12",
+      "validRows": 2280391,
+      "totalVol": 50569590,
+      "totalPremium": 22122523300,
+      "marketCp": 1.3775624178665884,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-11",
+      "validRows": 2171191,
+      "totalVol": 44916611,
+      "totalPremium": 17527445067,
+      "marketCp": 1.4076178982911591,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-10",
+      "validRows": 2343494,
+      "totalVol": 46010972,
+      "totalPremium": 16647814447,
+      "marketCp": 1.4853164706291602,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-07",
+      "validRows": 2736609,
+      "totalVol": 64550909,
+      "totalPremium": 22446467220,
+      "marketCp": 1.44742402485744,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-06",
+      "validRows": 2361600,
+      "totalVol": 51040463,
+      "totalPremium": 20835007606,
+      "marketCp": 1.539411543481033,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-05",
+      "validRows": 2378573,
+      "totalVol": 50826737,
+      "totalPremium": 17505454371,
+      "marketCp": 1.5308909771255608,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "AMD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-04",
+      "validRows": 2292859,
+      "totalVol": 47762299,
+      "totalPremium": 19790444662,
+      "marketCp": 1.4774636868819218,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "PLTR"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-02-03",
+      "validRows": 2511250,
+      "totalVol": 54667079,
+      "totalPremium": 23896607487,
+      "marketCp": 1.1862830701981537,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-31",
+      "validRows": 2834569,
+      "totalVol": 69809126,
+      "totalPremium": 25889562114,
+      "marketCp": 1.430215409039686,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-30",
+      "validRows": 2531012,
+      "totalVol": 59708595,
+      "totalPremium": 23827150350,
+      "marketCp": 1.5522161909206929,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-29",
+      "validRows": 2150367,
+      "totalVol": 45366593,
+      "totalPremium": 18197898600,
+      "marketCp": 1.489940313783483,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-28",
+      "validRows": 2370540,
+      "totalVol": 49364150,
+      "totalPremium": 21739035557,
+      "marketCp": 1.590316305814236,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-27",
+      "validRows": 2939151,
+      "totalVol": 62549677,
+      "totalPremium": 30825891214,
+      "marketCp": 1.336468999247993,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-24",
+      "validRows": 2432174,
+      "totalVol": 55836305,
+      "totalPremium": 20457469517,
+      "marketCp": 1.5609907231787155,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-23",
+      "validRows": 2121939,
+      "totalVol": 47797578,
+      "totalPremium": 18577838653,
+      "marketCp": 1.4967679059847163,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-22",
+      "validRows": 2382941,
+      "totalVol": 51157472,
+      "totalPremium": 24000336091,
+      "marketCp": 1.5541713286591086,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-21",
+      "validRows": 2623115,
+      "totalVol": 53723022,
+      "totalPremium": 21178774545.5,
+      "marketCp": 1.4947873162525553,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-17",
+      "validRows": 2680570,
+      "totalVol": 65518155,
+      "totalPremium": 30176187056,
+      "marketCp": 1.5947214861107601,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-16",
+      "validRows": 2093288,
+      "totalVol": 55309232,
+      "totalPremium": 28544246832,
+      "marketCp": 1.1528663783968012,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-15",
+      "validRows": 2358613,
+      "totalVol": 56538393,
+      "totalPremium": 25061682731,
+      "marketCp": 1.427636242504825,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-14",
+      "validRows": 2047577,
+      "totalVol": 50369570,
+      "totalPremium": 23724786901,
+      "marketCp": 1.4766406101723584,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-13",
+      "validRows": 2187227,
+      "totalVol": 51055825,
+      "totalPremium": 21751588744,
+      "marketCp": 1.2167965989666347,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-10",
+      "validRows": 2603538,
+      "totalVol": 64605423,
+      "totalPremium": 27519644753,
+      "marketCp": 1.2001988731091415,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-08",
+      "validRows": 2078056,
+      "totalVol": 53669869,
+      "totalPremium": 24872949059,
+      "marketCp": 1.2190731685655425,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-07",
+      "validRows": 2221472,
+      "totalVol": 56239635,
+      "totalPremium": 26033348826,
+      "marketCp": 1.4698621286256683,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-06",
+      "validRows": 2593948,
+      "totalVol": 58482491,
+      "totalPremium": 24440040637,
+      "marketCp": 1.554970081080584,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-03",
+      "validRows": 2403209,
+      "totalVol": 54962743,
+      "totalPremium": 22503112782,
+      "marketCp": 1.485107304390422,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2025-01-02",
+      "validRows": 2150429,
+      "totalVol": 50350963,
+      "totalPremium": 26266975550,
+      "marketCp": 1.3418640825756645,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-31",
+      "validRows": 1728350,
+      "totalVol": 39969356,
+      "totalPremium": 18018890330,
+      "marketCp": 1.5386135567704937,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-30",
+      "validRows": 1965938,
+      "totalVol": 44680576,
+      "totalPremium": 23910902494,
+      "marketCp": 1.3551023757922211,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-27",
+      "validRows": 2156423,
+      "totalVol": 51803419,
+      "totalPremium": 23270543659,
+      "marketCp": 1.4238739286938675,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-26",
+      "validRows": 1807681,
+      "totalVol": 41279666,
+      "totalPremium": 20733958371,
+      "marketCp": 1.4369515449470953,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-24",
+      "validRows": 1285028,
+      "totalVol": 30694936,
+      "totalPremium": 14549410611,
+      "marketCp": 1.6516010148927942,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-23",
+      "validRows": 2051929,
+      "totalVol": 45069686,
+      "totalPremium": 22427496464.5,
+      "marketCp": 1.514241713753009,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-20",
+      "validRows": 2645297,
+      "totalVol": 68766836,
+      "totalPremium": 37957607832.5,
+      "marketCp": 1.399524944082076,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-19",
+      "validRows": 2575461,
+      "totalVol": 64837395,
+      "totalPremium": 45089911554,
+      "marketCp": 1.073026242420553,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-18",
+      "validRows": 2726408,
+      "totalVol": 66538082,
+      "totalPremium": 33690203660,
+      "marketCp": 1.3657545627064274,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-17",
+      "validRows": 2103504,
+      "totalVol": 48885142,
+      "totalPremium": 27001956623,
+      "marketCp": 1.421102163132236,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-16",
+      "validRows": 2461976,
+      "totalVol": 57648985,
+      "totalPremium": 31090302847,
+      "marketCp": 1.8737478289487262,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "FXI"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-13",
+      "validRows": 2361554,
+      "totalVol": 58069922,
+      "totalPremium": 23286798402,
+      "marketCp": 1.4769704567450934,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-12",
+      "validRows": 1978319,
+      "totalVol": 48028574,
+      "totalPremium": 20653985302.5,
+      "marketCp": 1.4362134427786826,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-11",
+      "validRows": 2268700,
+      "totalVol": 51674639,
+      "totalPremium": 23585675815,
+      "marketCp": 1.4854488518709272,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-10",
+      "validRows": 2149688,
+      "totalVol": 48023857,
+      "totalPremium": 18833885750,
+      "marketCp": 1.530723370412497,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-09",
+      "validRows": 2492071,
+      "totalVol": 54957481,
+      "totalPremium": 21938734005,
+      "marketCp": 1.5818695217614456,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-06",
+      "validRows": 2480259,
+      "totalVol": 54839434,
+      "totalPremium": 21787977846,
+      "marketCp": 1.5437112815223537,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-05",
+      "validRows": 2252860,
+      "totalVol": 50898278,
+      "totalPremium": 27094799626,
+      "marketCp": 1.5409405042864222,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-04",
+      "validRows": 2269549,
+      "totalVol": 48154317,
+      "totalPremium": 21785055345,
+      "marketCp": 1.5636236475768448,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-03",
+      "validRows": 1893224,
+      "totalVol": 40842530,
+      "totalPremium": 19082384416,
+      "marketCp": 1.4505363126105042,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-12-02",
+      "validRows": 2212636,
+      "totalVol": 46165397,
+      "totalPremium": 18021736253,
+      "marketCp": 1.5093646902022557,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-29",
+      "validRows": 1476757,
+      "totalVol": 38743718,
+      "totalPremium": 15132823145,
+      "marketCp": 1.836949975400571,
+      "topSymbols": [
+        "SPY",
+        "BITO",
+        "NVDA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-27",
+      "validRows": 1985064,
+      "totalVol": 45991145,
+      "totalPremium": 17080764504,
+      "marketCp": 1.390109785886522,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-26",
+      "validRows": 2005739,
+      "totalVol": 46304101,
+      "totalPremium": 19134894825,
+      "marketCp": 1.3732052367029248,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-25",
+      "validRows": 2445685,
+      "totalVol": 54916539,
+      "totalPremium": 21465350396,
+      "marketCp": 1.7433952044907395,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-22",
+      "validRows": 2471422,
+      "totalVol": 58181876,
+      "totalPremium": 21105814338.5,
+      "marketCp": 1.5618247494496855,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-21",
+      "validRows": 2462580,
+      "totalVol": 57899837,
+      "totalPremium": 28155748969,
+      "marketCp": 1.5360148853542845,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-20",
+      "validRows": 2057459,
+      "totalVol": 44872787,
+      "totalPremium": 24092988555,
+      "marketCp": 1.5085539339140235,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-19",
+      "validRows": 2016017,
+      "totalVol": 45698412,
+      "totalPremium": 20119702721,
+      "marketCp": 1.395518704173301,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-18",
+      "validRows": 2159239,
+      "totalVol": 45894860,
+      "totalPremium": 19611631787,
+      "marketCp": 1.5281805263567274,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-15",
+      "validRows": 2615937,
+      "totalVol": 68133507,
+      "totalPremium": 26594630188.5,
+      "marketCp": 1.2730897903987468,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-14",
+      "validRows": 2144697,
+      "totalVol": 58469572,
+      "totalPremium": 28697409397.5,
+      "marketCp": 1.1312082282225429,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-13",
+      "validRows": 2294297,
+      "totalVol": 54637346,
+      "totalPremium": 23420267167,
+      "marketCp": 1.5166887739772428,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-12",
+      "validRows": 2226828,
+      "totalVol": 53813824,
+      "totalPremium": 25116058736,
+      "marketCp": 1.533018880358124,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-11",
+      "validRows": 2546262,
+      "totalVol": 55356876,
+      "totalPremium": 29018699038,
+      "marketCp": 1.7227916721550214,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-08",
+      "validRows": 2553311,
+      "totalVol": 60848694,
+      "totalPremium": 23948101050,
+      "marketCp": 1.4819955199121293,
+      "topSymbols": [
+        "TSLA",
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-07",
+      "validRows": 2550676,
+      "totalVol": 62725707,
+      "totalPremium": 31641400056,
+      "marketCp": 1.5613809601764774,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "ET"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-06",
+      "validRows": 2782453,
+      "totalVol": 66860319,
+      "totalPremium": 27921496280,
+      "marketCp": 1.4874325543842388,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-05",
+      "validRows": 1792281,
+      "totalVol": 44989863,
+      "totalPremium": 18484129053,
+      "marketCp": 1.247964084829499,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-04",
+      "validRows": 1784999,
+      "totalVol": 42522915,
+      "totalPremium": 14987741436,
+      "marketCp": 1.1159688918163646,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-11-01",
+      "validRows": 2097928,
+      "totalVol": 50868526,
+      "totalPremium": 19115953941,
+      "marketCp": 1.2064863469321663,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-31",
+      "validRows": 2347850,
+      "totalVol": 58625672,
+      "totalPremium": 25648901538,
+      "marketCp": 1.3246536157119009,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-30",
+      "validRows": 2055382,
+      "totalVol": 46939810,
+      "totalPremium": 19287829471,
+      "marketCp": 1.3643478871438894,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "SMCI"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-29",
+      "validRows": 1914690,
+      "totalVol": 41858187,
+      "totalPremium": 19170181029,
+      "marketCp": 1.3873602790492192,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-28",
+      "validRows": 1914880,
+      "totalVol": 39805835,
+      "totalPremium": 15212159697,
+      "marketCp": 1.3365827813574367,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-25",
+      "validRows": 2167925,
+      "totalVol": 53425194,
+      "totalPremium": 19247130528,
+      "marketCp": 1.3258575297824051,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-24",
+      "validRows": 1819616,
+      "totalVol": 44713017,
+      "totalPremium": 18124598387,
+      "marketCp": 1.3818894540130584,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-23",
+      "validRows": 1977604,
+      "totalVol": 48572354,
+      "totalPremium": 15950608187,
+      "marketCp": 1.3430173194952313,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-22",
+      "validRows": 1705972,
+      "totalVol": 39684760,
+      "totalPremium": 12187373938,
+      "marketCp": 1.3412413710264952,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-21",
+      "validRows": 1897103,
+      "totalVol": 41462161,
+      "totalPremium": 14171368596,
+      "marketCp": 1.2933563778008699,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-18",
+      "validRows": 2094462,
+      "totalVol": 48792550,
+      "totalPremium": 16867902823.5,
+      "marketCp": 1.541691405927275,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-17",
+      "validRows": 1895636,
+      "totalVol": 47480288,
+      "totalPremium": 20884118233,
+      "marketCp": 1.3219048189111056,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-16",
+      "validRows": 1859481,
+      "totalVol": 44008293,
+      "totalPremium": 14895640059,
+      "marketCp": 1.485075725470078,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-15",
+      "validRows": 2077648,
+      "totalVol": 52551419,
+      "totalPremium": 20322597304,
+      "marketCp": 1.3744783856910883,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-14",
+      "validRows": 1970699,
+      "totalVol": 41803097,
+      "totalPremium": 16864773819,
+      "marketCp": 1.509273088029043,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-11",
+      "validRows": 2151000,
+      "totalVol": 51972650,
+      "totalPremium": 17168019883.5,
+      "marketCp": 1.414590818341945,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-10",
+      "validRows": 1783819,
+      "totalVol": 44917171,
+      "totalPremium": 16610680280,
+      "marketCp": 1.2907852002691587,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-09",
+      "validRows": 1863568,
+      "totalVol": 44895032,
+      "totalPremium": 15513331732,
+      "marketCp": 1.3265600832223345,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-08",
+      "validRows": 1829505,
+      "totalVol": 43682162,
+      "totalPremium": 15629991795,
+      "marketCp": 1.3912271051884213,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "FXI"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-07",
+      "validRows": 1982113,
+      "totalVol": 49705201,
+      "totalPremium": 16431293669,
+      "marketCp": 1.5045581716239973,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "FXI",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-04",
+      "validRows": 2124550,
+      "totalVol": 54348902,
+      "totalPremium": 17167276923,
+      "marketCp": 1.3073529202614091,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-03",
+      "validRows": 1737887,
+      "totalVol": 45125161,
+      "totalPremium": 16860980730,
+      "marketCp": 1.3225809755639104,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-02",
+      "validRows": 1739435,
+      "totalVol": 44580209,
+      "totalPremium": 16085010968,
+      "marketCp": 1.4241960494381416,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "FXI",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-10-01",
+      "validRows": 2028746,
+      "totalVol": 51765244,
+      "totalPremium": 17997975725,
+      "marketCp": 1.4173516887128819,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-30",
+      "validRows": 1828538,
+      "totalVol": 43844046,
+      "totalPremium": 18039670410,
+      "marketCp": 1.4657692934546953,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "FXI"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-27",
+      "validRows": 2097164,
+      "totalVol": 51407468,
+      "totalPremium": 15647861801,
+      "marketCp": 1.5030387783673238,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-26",
+      "validRows": 2070065,
+      "totalVol": 53995509,
+      "totalPremium": 27005077363,
+      "marketCp": 1.659893538265948,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "FXI"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-25",
+      "validRows": 1688972,
+      "totalVol": 40314181,
+      "totalPremium": 16143711702,
+      "marketCp": 1.3729881651911147,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-24",
+      "validRows": 1817993,
+      "totalVol": 44345848,
+      "totalPremium": 13925792558,
+      "marketCp": 1.572690115669347,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-23",
+      "validRows": 1789323,
+      "totalVol": 37565822,
+      "totalPremium": 13392486879,
+      "marketCp": 1.358628952367223,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-20",
+      "validRows": 2035209,
+      "totalVol": 52134640,
+      "totalPremium": 18202208274.5,
+      "marketCp": 1.3535601256715435,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-19",
+      "validRows": 2220434,
+      "totalVol": 54472811,
+      "totalPremium": 26378405969,
+      "marketCp": 1.230001963381221,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-18",
+      "validRows": 1808241,
+      "totalVol": 42271651,
+      "totalPremium": 16794087479,
+      "marketCp": 1.3340888226635534,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-17",
+      "validRows": 1736307,
+      "totalVol": 41583137,
+      "totalPremium": 15550719863,
+      "marketCp": 1.3619736726260632,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-16",
+      "validRows": 1645668,
+      "totalVol": 37605845,
+      "totalPremium": 12800165476,
+      "marketCp": 1.3510130165860694,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-13",
+      "validRows": 2050593,
+      "totalVol": 51733464,
+      "totalPremium": 18036875735,
+      "marketCp": 1.4809753392793146,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-12",
+      "validRows": 1901165,
+      "totalVol": 50422802,
+      "totalPremium": 20560720010,
+      "marketCp": 1.2332346193959423,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-11",
+      "validRows": 1954933,
+      "totalVol": 50322758,
+      "totalPremium": 18367567899,
+      "marketCp": 1.2541670576825952,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-10",
+      "validRows": 1612268,
+      "totalVol": 39260432,
+      "totalPremium": 14548333598,
+      "marketCp": 1.1384954134516962,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-09",
+      "validRows": 1735137,
+      "totalVol": 37914434,
+      "totalPremium": 14094754687.5,
+      "marketCp": 1.16704865172582,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-06",
+      "validRows": 2230436,
+      "totalVol": 55349153,
+      "totalPremium": 22470580434,
+      "marketCp": 1.128684545890603,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-05",
+      "validRows": 1710361,
+      "totalVol": 44535078,
+      "totalPremium": 19109187811,
+      "marketCp": 1.1679276176797826,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-04",
+      "validRows": 1753977,
+      "totalVol": 40863523,
+      "totalPremium": 15373474329,
+      "marketCp": 1.1682187337155527,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-09-03",
+      "validRows": 2119957,
+      "totalVol": 49196288,
+      "totalPremium": 17587011058,
+      "marketCp": 1.3130691308165618,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-30",
+      "validRows": 1860299,
+      "totalVol": 45668010,
+      "totalPremium": 14910231864,
+      "marketCp": 1.4024054560705466,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-29",
+      "validRows": 1949794,
+      "totalVol": 46558446,
+      "totalPremium": 20492393281.5,
+      "marketCp": 1.3410081846006903,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-28",
+      "validRows": 1812454,
+      "totalVol": 39016734,
+      "totalPremium": 15687472986,
+      "marketCp": 1.3138024233979522,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-27",
+      "validRows": 1512675,
+      "totalVol": 31573796,
+      "totalPremium": 11076450403,
+      "marketCp": 1.3031204441883946,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-26",
+      "validRows": 1734871,
+      "totalVol": 36280962,
+      "totalPremium": 11898775561,
+      "marketCp": 1.3455839217718075,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-23",
+      "validRows": 2084906,
+      "totalVol": 50877834,
+      "totalPremium": 15006936498,
+      "marketCp": 1.4008719953256505,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-22",
+      "validRows": 1831358,
+      "totalVol": 46035297,
+      "totalPremium": 16660960409,
+      "marketCp": 1.3243738015301032,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-21",
+      "validRows": 1678209,
+      "totalVol": 37871162,
+      "totalPremium": 12443587055,
+      "marketCp": 1.4706932707869806,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-20",
+      "validRows": 1710205,
+      "totalVol": 39540326,
+      "totalPremium": 14800803210,
+      "marketCp": 1.409250103629194,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-19",
+      "validRows": 1938020,
+      "totalVol": 41062642,
+      "totalPremium": 14390181353.5,
+      "marketCp": 1.4902135023593952,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-16",
+      "validRows": 1969626,
+      "totalVol": 48874309,
+      "totalPremium": 17812295934,
+      "marketCp": 1.3915728247524117,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-15",
+      "validRows": 2204921,
+      "totalVol": 56084100,
+      "totalPremium": 24451940514,
+      "marketCp": 1.2910211811238068,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-14",
+      "validRows": 1701958,
+      "totalVol": 41934355,
+      "totalPremium": 15559177982,
+      "marketCp": 1.334348861681955,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-13",
+      "validRows": 1844099,
+      "totalVol": 43405152,
+      "totalPremium": 16356890388,
+      "marketCp": 1.217536702134698,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-12",
+      "validRows": 1682273,
+      "totalVol": 38909494,
+      "totalPremium": 15648626199,
+      "marketCp": 1.125168422197315,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-09",
+      "validRows": 1805364,
+      "totalVol": 42427076,
+      "totalPremium": 15868077288,
+      "marketCp": 1.1592887241276557,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-08",
+      "validRows": 1943950,
+      "totalVol": 48694446,
+      "totalPremium": 23263151346,
+      "marketCp": 1.1384770435972777,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-07",
+      "validRows": 2120723,
+      "totalVol": 50969101,
+      "totalPremium": 24821306725,
+      "marketCp": 1.069013094197694,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-06",
+      "validRows": 2078133,
+      "totalVol": 45627241,
+      "totalPremium": 25357147514,
+      "marketCp": 1.1133976577524651,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-05",
+      "validRows": 1809976,
+      "totalVol": 40391436,
+      "totalPremium": 31150406696,
+      "marketCp": 0.9303423060074953,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-02",
+      "validRows": 2763982,
+      "totalVol": 70461233,
+      "totalPremium": 35017812233,
+      "marketCp": 1.0498516298202636,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "VIX",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-08-01",
+      "validRows": 2476843,
+      "totalVol": 61963421,
+      "totalPremium": 25112958035,
+      "marketCp": 1.1777976995979698,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-31",
+      "validRows": 2107602,
+      "totalVol": 49230497,
+      "totalPremium": 17497053555,
+      "marketCp": 1.4231837822863953,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-30",
+      "validRows": 1903938,
+      "totalVol": 45173303,
+      "totalPremium": 16303717029,
+      "marketCp": 1.2457712787800124,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-29",
+      "validRows": 1702086,
+      "totalVol": 37502530,
+      "totalPremium": 12803169598,
+      "marketCp": 1.3156140708459714,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-26",
+      "validRows": 1986624,
+      "totalVol": 47422728,
+      "totalPremium": 15186914692,
+      "marketCp": 1.233033126473378,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-25",
+      "validRows": 2230313,
+      "totalVol": 58063132,
+      "totalPremium": 23856512990,
+      "marketCp": 1.2679380965198168,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-24",
+      "validRows": 2222915,
+      "totalVol": 55297303,
+      "totalPremium": 25645555692,
+      "marketCp": 1.2195062694276477,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-23",
+      "validRows": 1682908,
+      "totalVol": 37421267,
+      "totalPremium": 11634568825,
+      "marketCp": 1.334948503087868,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "IWM",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-22",
+      "validRows": 1930558,
+      "totalVol": 42226082,
+      "totalPremium": 13981302638,
+      "marketCp": 1.4067646678786911,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-19",
+      "validRows": 2107497,
+      "totalVol": 51802881,
+      "totalPremium": 18143976526.5,
+      "marketCp": 1.320737521622426,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-18",
+      "validRows": 2310547,
+      "totalVol": 60921591,
+      "totalPremium": 23538043617,
+      "marketCp": 1.2416730112230483,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-17",
+      "validRows": 2346855,
+      "totalVol": 58210598,
+      "totalPremium": 22046040427,
+      "marketCp": 1.4931674379659114,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-16",
+      "validRows": 2061462,
+      "totalVol": 51883525,
+      "totalPremium": 17063528667,
+      "marketCp": 1.5985459648945668,
+      "topSymbols": [
+        "SPY",
+        "IWM",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-15",
+      "validRows": 2124180,
+      "totalVol": 50636948,
+      "totalPremium": 17979197192,
+      "marketCp": 1.5544589598205394,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "IWM",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-12",
+      "validRows": 2217202,
+      "totalVol": 57496136,
+      "totalPremium": 18606877001,
+      "marketCp": 1.5118510982944215,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-11",
+      "validRows": 2238210,
+      "totalVol": 61928022,
+      "totalPremium": 21233021830,
+      "marketCp": 1.4955147200781633,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-10",
+      "validRows": 1868511,
+      "totalVol": 44446398,
+      "totalPremium": 16956209357,
+      "marketCp": 1.5227592038650555,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-09",
+      "validRows": 1707550,
+      "totalVol": 40851165,
+      "totalPremium": 15896700674,
+      "marketCp": 1.6427425179203239,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-08",
+      "validRows": 1798420,
+      "totalVol": 40411248,
+      "totalPremium": 19820781015,
+      "marketCp": 1.6160192666684836,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-05",
+      "validRows": 2034471,
+      "totalVol": 47220817,
+      "totalPremium": 16571408627,
+      "marketCp": 1.5396714339451063,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-03",
+      "validRows": 1255448,
+      "totalVol": 34141235,
+      "totalPremium": 12952775922,
+      "marketCp": 1.5663874637334234,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-02",
+      "validRows": 1649594,
+      "totalVol": 40365714,
+      "totalPremium": 14679119689,
+      "marketCp": 1.3388794088965656,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "NVDA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-07-01",
+      "validRows": 1801068,
+      "totalVol": 41358029,
+      "totalPremium": 12988090097,
+      "marketCp": 1.3832351584967246,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-28",
+      "validRows": 1979541,
+      "totalVol": 54290379,
+      "totalPremium": 18042752075,
+      "marketCp": 1.380658914779671,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-27",
+      "validRows": 1696061,
+      "totalVol": 41830617,
+      "totalPremium": 15625311768,
+      "marketCp": 1.468200744190196,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "AMZN",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-26",
+      "validRows": 1643299,
+      "totalVol": 41523181,
+      "totalPremium": 13445652657,
+      "marketCp": 1.5766874070389434,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "TSLA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-25",
+      "validRows": 1620280,
+      "totalVol": 38281865,
+      "totalPremium": 12986185456,
+      "marketCp": 1.360324083590862,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-24",
+      "validRows": 1901636,
+      "totalVol": 44638484,
+      "totalPremium": 16668354402,
+      "marketCp": 1.3994970345800015,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-21",
+      "validRows": 1963828,
+      "totalVol": 50927143,
+      "totalPremium": 20983499687,
+      "marketCp": 1.3529214755146837,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-20",
+      "validRows": 2079766,
+      "totalVol": 58890213,
+      "totalPremium": 32908826853,
+      "marketCp": 1.2599773957026508,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AMD"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-18",
+      "validRows": 1783808,
+      "totalVol": 43310878,
+      "totalPremium": 21973699892,
+      "marketCp": 1.5124163990232693,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-17",
+      "validRows": 2010617,
+      "totalVol": 49861831,
+      "totalPremium": 23015858488,
+      "marketCp": 1.3659885174527715,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-14",
+      "validRows": 1918881,
+      "totalVol": 52273501,
+      "totalPremium": 19089657947,
+      "marketCp": 1.2924161891192558,
+      "topSymbols": [
+        "NVDA",
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-13",
+      "validRows": 1838169,
+      "totalVol": 49758362,
+      "totalPremium": 27246834616,
+      "marketCp": 1.3237951850835832,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "TSLA",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-12",
+      "validRows": 2124622,
+      "totalVol": 54760752,
+      "totalPremium": 24904179997,
+      "marketCp": 1.520975670478938,
+      "topSymbols": [
+        "SPY",
+        "AAPL",
+        "NVDA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-11",
+      "validRows": 1609553,
+      "totalVol": 40701856,
+      "totalPremium": 13437220206.5,
+      "marketCp": 1.373050557897986,
+      "topSymbols": [
+        "SPY",
+        "AAPL",
+        "NVDA",
+        "QQQ",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-10",
+      "validRows": 1711758,
+      "totalVol": 39841263,
+      "totalPremium": 15792766930,
+      "marketCp": 1.4606058012130698,
+      "topSymbols": [
+        "SPY",
+        "NVDA",
+        "QQQ",
+        "SPXW",
+        "AAPL"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-07",
+      "validRows": 1931802,
+      "totalVol": 45460402,
+      "totalPremium": 16613361483.5,
+      "marketCp": 1.305673275494886,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "GME",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-06",
+      "validRows": 1812887,
+      "totalVol": 43457361,
+      "totalPremium": 21354973915,
+      "marketCp": 1.4120694831424903,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "TSLA",
+        "SPXW"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-05",
+      "validRows": 1944683,
+      "totalVol": 41987411,
+      "totalPremium": 19350320093,
+      "marketCp": 1.2914028239310988,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-04",
+      "validRows": 1622726,
+      "totalVol": 37661680,
+      "totalPremium": 13359183958.5,
+      "marketCp": 1.1475542295978618,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-06-03",
+      "validRows": 1850345,
+      "totalVol": 41412118,
+      "totalPremium": 15824697073,
+      "marketCp": 1.367949428081689,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-31",
+      "validRows": 2138913,
+      "totalVol": 52515242,
+      "totalPremium": 21470360431,
+      "marketCp": 1.4744570908783352,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "BITO",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-30",
+      "validRows": 1837636,
+      "totalVol": 41611008,
+      "totalPremium": 21232596257,
+      "marketCp": 1.2704313409494157,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-29",
+      "validRows": 1625355,
+      "totalVol": 38500983,
+      "totalPremium": 19575695548,
+      "marketCp": 1.1139767301579249,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "IWM"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-28",
+      "validRows": 1826749,
+      "totalVol": 36867522,
+      "totalPremium": 16917681728,
+      "marketCp": 1.3983796090593152,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-24",
+      "validRows": 1818087,
+      "totalVol": 39979407,
+      "totalPremium": 16400369018,
+      "marketCp": 1.1671102587089934,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "NVDA",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-23",
+      "validRows": 2062077,
+      "totalVol": 50161706,
+      "totalPremium": 22416957133,
+      "marketCp": 1.2628900724849053,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "NVDA",
+        "SPXW",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-22",
+      "validRows": 1763310,
+      "totalVol": 37888276,
+      "totalPremium": 16509099276,
+      "marketCp": 1.2801905794053974,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "TSLA",
+        "NVDA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-21",
+      "validRows": 1576791,
+      "totalVol": 33342267,
+      "totalPremium": 12543352091,
+      "marketCp": 1.4190733504006436,
+      "topSymbols": [
+        "SPY",
+        "TSLA",
+        "QQQ",
+        "SPXW",
+        "VIX"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-20",
+      "validRows": 1858132,
+      "totalVol": 37437151,
+      "totalPremium": 13216569120,
+      "marketCp": 1.2702356670613402,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "SPXW",
+        "VIX",
+        "TSLA"
+      ],
+      "rebuilt": false
+    },
+    {
+      "date": "2024-05-17",
+      "validRows": 1933456,
+      "totalVol": 47123391,
+      "totalPremium": 17764241211,
+      "marketCp": 1.3995397920168289,
+      "topSymbols": [
+        "SPY",
+        "QQQ",
+        "TSLA",
+        "SPXW",
+        "NVDA"
+      ],
+      "rebuilt": false
+    }
+  ]
+}
