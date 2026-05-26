@@ -1,10 +1,11 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import { enterDevPlugin, enterProdPlugin } from 'vite-plugin-enter-dev';
 
 // GitHub Pages deploys at https://<user>.github.io/kzg-option-house/
 // so we use a relative base. "./" also works for local file:// previews.
 export default defineConfig({
-  plugins: [react()],
+  plugins: [...enterProdPlugin(), ...enterDevPlugin(), react()],
   base: "./",
   build: {
     target: "es2020",
