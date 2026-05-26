@@ -1,89 +1,89 @@
-# KZG Option House — Static Clone
+# KZG Option House — React + Vite Edition
 
-A faithful, no-build, vanilla-JS clone of [`kzg-option-house.netlify.app`](https://kzg-option-house.netlify.app/) — a minute-aggregate US options daily report covering **505 trading days** (2024-05-17 → 2026-05-22).
+A React + Vite port of [`kzg-option-house.netlify.app`](https://kzg-option-house.netlify.app/) — a minute-aggregate US options daily report covering **505 trading days** (2024-05-17 → 2026-05-22).
 
-> **For research / educational use only.** All data is a static snapshot of publicly observable market activity. See [Disclaimer](#disclaimer).
+> **Vanilla version** lives on the [`main`](https://github.com/zcardb/kzg-option-house/tree/main) branch and is live at <https://zcardb.github.io/kzg-option-house/>.
+> **This branch (`react`)** is the same dashboard wrapped in a Vite + React shell — identical behavior, modern dev experience.
 
----
+## Tech stack
 
-## Live demo
+- **React 18** + JSX
+- **Vite 5** (dev server, HMR, production build, esbuild + Rollup)
+- **html2canvas 1.4.1** (npm dep, for PNG export) — replaces the vendored `vendor/` script
+- Pure CSS (single `src/styles.css`, ~7600 lines, with CSS variables for light/dark themes)
+- Static JSON data under `public/data/` (26 MB, 614 files)
 
-GitHub Pages: <https://zcardb.github.io/kzg-option-house/>
+## Architecture
 
-## What's in the box
+This branch uses a **pragmatic "Vite shell + legacy core" pattern**:
 
-- `index.html` — single-page shell (topbar, timeline, metric rail, session tape, workbench, 6 analysis panels)
-- `styles.css` — full design tokens, light + dark theme, all panel layouts (~7600 lines)
-- `app.js` — vanilla renderer (~2500 lines) covering:
-  - Daily report canvas (PNG export via `html2canvas`)
-  - Cross-day trend (30D / 90D / 1Y / ALL)
-  - Market signal / regime / heatmap / bucket / rotation / momentum panels
-  - Floating per-symbol tooltip (60-day sparklines + 8 metrics)
-  - Full Chinese / English toggle, light / dark theme, persisted in `localStorage`
-- `vendor/html2canvas.min.js` — only third-party dep (PNG export)
-- `data/` — 26 MB of real packed data (505 day files, 98 symbol series, daily + symbol analytics)
+- `src/App.jsx` — a 1:1 JSX translation of the original `index.html` body. All the original `id` and `class` attributes are preserved.
+- `src/legacy/app.js` — the original 2500-line dashboard module, unchanged except for:
+  1. `import html2canvas from "html2canvas"` (was a `<script>` tag)
+  2. The bottom-of-file `loadIndex().catch(...)` is now wrapped in an exported `init()` function
+- React mounts the DOM shell, then calls `init()` once in a `useEffect`. From that point the original code drives everything (event listeners, fetches, re-renders, tooltip, PNG export).
 
-## How it differs from the original
+This guarantees **100% behavioral parity** with the vanilla branch while giving us the React + Vite tech stack benefits:
 
-- ✅ Anti-scrape layer **disabled** (right-click, copy, DevTools all work)
-- ✅ Production base64-gzip blob replaced with **plain `./data/*.json` fetches**
-- ✅ Days are **lazy-loaded on demand** (only latest day + analytics + symbol-series bundle fetched up front) → first paint < 1.5 s instead of preloading all 25 MB
-- ✅ Neighbouring days prefetched in the background after the first render for instant timeline scrubbing
-- ✅ All 98 symbol series bundled into a single `data/symbol_series.json` to dodge 98 round-trips
-
-Nothing else has been changed — every panel, tooltip, narrative and table is rendered by the original codepaths.
+- ✅ `npm run dev` HMR (CSS edits are instant)
+- ✅ `npm run build` produces minified, hashed, gzip-friendly bundles
+- ✅ React DevTools integration
+- ✅ Standard `package.json` workflow
+- ✅ A clean migration path to gradually componentize panels if desired
 
 ## Run locally
 
 ```bash
-git clone https://github.com/zcardb/kzg-option-house.git
+git clone -b react https://github.com/zcardb/kzg-option-house.git
 cd kzg-option-house
-python3 -m http.server 8000
-open http://127.0.0.1:8000/
+npm install
+npm run dev          # http://127.0.0.1:5173
+npm run build        # → dist/
+npm run preview      # serve the production build
 ```
-
-No `npm install`, no bundler, no build step.
 
 ## Project structure
 
 ```
 kzg-option-house/
-├── index.html
-├── styles.css
-├── app.js
-├── vendor/
-│   └── html2canvas.min.js
-└── data/
-    ├── index.json                  # timeline + per-day previews (~152 KB)
-    ├── analytics_daily.json        # 505 rows of KPIs (~228 KB)
-    ├── analytics_symbols.json      # cumulative top-symbol ranks (~8 KB)
-    ├── symbol_series.json          # 98-symbol cross-day series bundle (~4.3 MB)
-    ├── _summary.json               # snapshot metadata
-    ├── _all_symbols.json           # universe enumeration
-    ├── days/2024-05-17.json … 2026-05-22.json   # 505 daily packed reports (~22 MB)
-    └── series/AAPL.json … TSLA.json              # 98 per-symbol series (unbundled, optional)
+├── package.json
+├── vite.config.js          # base: "./" → relative paths for any host
+├── index.html              # Vite entry: <div id="root"> + main.jsx
+├── src/
+│   ├── main.jsx            # ReactDOM.createRoot().render(<App />)
+│   ├── App.jsx             # JSX 1:1 mirror of the original body
+│   ├── styles.css          # original styles, unchanged
+│   └── legacy/
+│       └── app.js          # 2500-line renderer, just exports init()
+└── public/
+    └── data/               # 26 MB, copied verbatim to dist/data/ at build
+        ├── index.json
+        ├── analytics_daily.json
+        ├── analytics_symbols.json
+        ├── symbol_series.json
+        ├── days/2024-05-17.json … 2026-05-22.json
+        └── series/AAPL.json … TSLA.json
 ```
 
-## Tech stack
+## Build output
 
-- Pure HTML + CSS + vanilla JS (no framework, no bundler)
-- `html2canvas` for PNG export
-- `localStorage` for theme / language persistence
-- Static hosting on GitHub Pages
+A vanilla `npm run build` produces:
 
-## Data origin
+```
+dist/index.html              0.41 KB │ gzip:   0.31 KB
+dist/assets/index-*.css    104.56 KB │ gzip:  17.40 KB
+dist/assets/index-*.js     430.49 KB │ gzip: 119.79 KB  (React + html2canvas + app.js)
+dist/data/                    26 MB                       (untouched JSON snapshot)
+```
 
-The packed dataset bundled here was extracted from the original site's `kzg-frame.js` blob (base64 + gzip JSON, decoded once and persisted to disk). The original creator pipelines from Polygon.io's `us_options_opra/minute_aggs_v1` flat files (see `PLAN.md` in the parent workspace for the full evidence chain).
+The whole `dist/` directory is self-contained and can be deployed to any static host.
 
-This clone does **not** include any live data pipeline — to keep it daily-fresh you would need:
-1. A Polygon.io Options Starter subscription (~$29/month)
-2. An ETL job that emits `data/days/{YYYY-MM-DD}.json` in the same schema each US market close
-3. A nightly `git push` (or any static-host re-upload)
+## What did NOT change
 
-## Disclaimer
+- Every panel renderer, narrative template, tooltip layout, PNG export, sparkline, heatmap, rotation quadrant, momentum row — identical to the vanilla branch.
+- The complete data schema and lazy-loading logic (only the latest day is preloaded; others are fetched on demand with ±3-day prefetch).
+- Anti-scrape layer is still disabled.
 
-This project is a UI study and a research artifact. The bundled snapshot reproduces the original site's static output and is intended for personal, non-commercial educational use only. If you are the original author and would like this taken down, please open an issue.
+## License & disclaimer
 
-## License
-
-Source code (HTML/CSS/JS in this repository) is MIT-licensed. The packaged data snapshot under `data/` remains the property of its original publisher and is included under fair-use research/education.
+Same as the vanilla branch — see the [`main` branch README](https://github.com/zcardb/kzg-option-house/blob/main/README.md). MIT license on code; data snapshot for research/education only.

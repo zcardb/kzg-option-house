@@ -1,3 +1,5 @@
+import html2canvas from "html2canvas";
+
 const state = {
   index: null,
   analytics: null,
@@ -2486,7 +2488,7 @@ function sheetHeatmap(heat, labels) {
 async function exportReportPng(date) {
   const button = $("downloadReport");
   const report = $("reportCanvas").querySelector(".kzg-sheet");
-  if (!window.html2canvas) {
+  if (typeof html2canvas !== "function") {
     alert("PNG renderer not loaded.");
     return;
   }
@@ -2502,7 +2504,7 @@ async function exportReportPng(date) {
     document.body.appendChild(wrapper);
     let canvas;
     try {
-      canvas = await window.html2canvas(clone, {
+      canvas = await html2canvas(clone, {
         backgroundColor: "#ffffff",
         scale: 2.5,
         useCORS: true,
@@ -2558,6 +2560,10 @@ function escapeHtml(value) {
     .replaceAll("'", "&#039;");
 }
 
-loadIndex().catch((error) => {
-  document.body.innerHTML = `<main class="panel" style="margin:24px"><h1>数据加载失败</h1><p>${escapeHtml(error.message)}</p></main>`;
-});
+// Exported entrypoint — called from React's <App /> useEffect after the
+// DOM shell (which mirrors the original index.html) has mounted.
+export function init() {
+  return loadIndex().catch((error) => {
+    document.body.innerHTML = `<main class="panel" style="margin:24px"><h1>数据加载失败</h1><p>${escapeHtml(error.message)}</p></main>`;
+  });
+}
